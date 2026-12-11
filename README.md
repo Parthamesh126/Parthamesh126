@@ -240,7 +240,7 @@ An interactive countertop configuration and pricing proof of concept supporting 
 - Saving and reloading project configurations.
 - ASP.NET Core REST API integration.
 
-[View Repository](https://github.com/Parthamesh126)
+[View Repository](https://github.com/Parthamesh126/stoneapp-countertop-quote)
 
 ---
 
