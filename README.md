@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/github-banner.png"
+    src="./assets/github-banner1.png"
     alt="Prathmesh Kanher - Full-Stack Software Engineer"
     width="100%"
   />
