@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="./assets/github-banner.png"
+    alt="Prathmesh Kanher - Full-Stack Software Engineer"
+    width="100%"
+  />
+</p>
+
 # Hi, I'm Prathmesh Kanher 👋
 
 ### Full-Stack Software Engineer | Java & Spring Boot | Angular & React | Microservices | AI Integration
