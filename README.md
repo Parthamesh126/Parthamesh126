@@ -184,17 +184,35 @@ A real-time multilingual speech-to-text application featuring AI-powered transcr
 
 A modernized full-stack project management application providing employee management, project assignments, authentication, and private cloud storage.
 
-**Technology Stack:** React, Node.js, Express, PostgreSQL, Supabase, Vite.
+Originally developed collaboratively during C-DAC PG-DAC in 2023 and independently modernized by Prathmesh Kanher in December 2026 using AI-assisted development.
+
+**Technology Stack:** React, Node.js, Express, PostgreSQL, Supabase, Vite, Render.
 
 **Key Features:**
+
 - Employee management and project assignments.
 - JWT authentication and role-based authorization.
-- PostgreSQL integration.
+- PostgreSQL database integration.
 - Private Supabase Storage.
+- Responsive administrator and employee interfaces.
 - Automated testing and CI configuration.
-- Cloud deployment.
+- Live cloud deployment.
 
-[View Repository](https://github.com/Parthamesh126/teamspace-project-management-system)
+**Project Evolution:**
+
+| Original Version — 2023 | Modernized Version — 2026 |
+| --- | --- |
+| Collaborative C-DAC academic project | Independent modernization |
+| MySQL/MariaDB | PostgreSQL |
+| Local image storage | Private Supabase Storage |
+| Original academic interface | Modern responsive dashboard |
+| Local application | Live cloud deployment |
+
+**Project Links:**
+
+- [Original C-DAC Project — 2023](https://github.com/Parthamesh126/Project-Management-System)
+- [Modernized Teamspace — 2026](https://github.com/Parthamesh126/teamspace-project-management-system)
+- [Live Application](https://teamspace-project-management-system.onrender.com/)
 
 ### 5. Library Management System
 
